@@ -6,8 +6,8 @@ Code and data for "Similarity-Based Integration of Spatially Sparse Urban Observ
 
 | File | Purpose |
 |---|---|
-| `data.csv` | Hourly pollutant records from the 13 Isfahan stations (local time) |
-| `IsfMet.csv` | Hourly city-level meteorology (UTC) |
+| `../data/data.csv` | Hourly pollutant records from the 13 Isfahan stations (local time) |
+| `../data/IsfMet.csv` | Hourly city-level meteorology (UTC) |
 | `data_pipeline.py` | Hourly index, chronological split, gap filling, scaling, DTW station groups |
 | `models.py` | DTW-enhanced CNN-GRU and the LSTM, GRU, CNN-LSTM and CNN-GRU baselines |
 | `train.py` | Trains one model per forecast lead time and evaluates it on the test period |
@@ -18,7 +18,7 @@ Code and data for "Similarity-Based Integration of Spatially Sparse Urban Observ
 
 ```bash
 pip install -r requirements.txt
-python train.py --data-dir . --out-dir results
+python train.py --data-dir ../data --out-dir results
 python report.py --results results --out figures
 ```
 
