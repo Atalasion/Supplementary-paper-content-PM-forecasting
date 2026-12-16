@@ -37,7 +37,3 @@ Finished runs are skipped, so an interrupted job can simply be restarted. On a r
 The baselines share the input window, meteorological branch and training settings. LSTM and GRU read the eight station series directly. CNN-LSTM and CNN-GRU apply the convolution to the target station only.
 
 `Proposed-plain` is the same network without batch normalization and He-normal initialization. Include it when comparing models, because it trains more stably.
-
-## Stored results
-
-`results/` and `figures/` hold a first run on a CPU (bfloat16, seed 42). It covers the proposed model at all nine horizons, persistence, and only part of the baselines. `run_colab.ipynb` trains the full set into `results_gpu/`.
