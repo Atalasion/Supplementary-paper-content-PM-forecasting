@@ -1,0 +1,5 @@
+numpy
+pandas
+numba
+torch>=2.0
+matplotlib
